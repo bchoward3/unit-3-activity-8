@@ -1,0 +1,56 @@
+
+#map {    
+    height: 700px;    
+    width: 90%;
+    display: inline-block;
+    vertical-align: top;
+    margin-top: 10px;
+    }
+
+
+#panel {  
+    width: 25%;  
+    padding: 20px;  
+    display: inline-flexbox;  
+    vertical-align: top;  
+    text-align: center;  
+    line-height: 42px;  
+}  
+
+.range-slider {  
+    width: 80%;  
+}  
+
+.step {  
+    width: 20%;  
+}  
+
+.step img {  
+    width: 100%;  
+}  
+
+#forward {  
+    float: right;  
+}  
+
+#reverse {  
+    float: left;  
+}
+
+.legend-control-container{
+    background-color: rgba(255,255,255,0.8);
+    padding: 10px;
+    border: solid gray 1px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+#attribute-legend{
+    overflow: visible;
+}
+
+.legend-circle{
+    fill:#ff7800;
+    fill-opacity:0.8;
+    stroke:#000;
+}
