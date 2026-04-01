@@ -4,22 +4,25 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width">
 
-    <title>Activity 8: Bubble Chart</title>
+    <title>Activity 9: D3 Map</title>
 
     <link rel="stylesheet" href="css/style.css">
 
-    <!-- D3 -->
+    <!--D3-->
     <script src="https://d3js.org/d3.v7.min.js"></script>
+
+    <!-- TopoJSON (needed to convert TopoJSON to GeoJSON) -->
+    <script src="https://unpkg.com/topojson-client@3"></script>
 </head>
 
 <body>
-    <h2>Brandon Howard GEOG 575 (Spring 2026) Activity 8: Bubblechart</h2>
+    <h2>Brandon Howard GEOG 575 (Spring 2026) Activity 9: D3 choropleth map</h2>
 
-    <!-- ✅ Container for D3 -->
+    <!-- Map container -->
     <div id="chart"></div>
 
+    <p>I decided to use a single year population value from my previous activity to show the current (2024) population distribution between the various municipalities in Chatham County. </p>
     <!-- Your script -->
-    <script src="js/bubblechart.js"></script>
-
+    <script src="js/main.js"></script>
 </body>
 </html>
